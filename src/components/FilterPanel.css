@@ -1,0 +1,131 @@
+.filter-panel {
+
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1.5rem;
+  padding-top: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.filter-panel h3 {
+  margin: 0 0 1rem 0;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.filter-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.filter-group label {
+  font-weight: 500;
+  color: #374151;
+  font-size: 0.9rem;
+}
+
+.filter-group input {
+  padding: 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+  background-color: #ffffff;
+  color: #374151;
+}
+
+/* Date picker icon styling */
+.filter-group input[type="date"] {
+  color-scheme: light;
+}
+
+.filter-group input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(0);
+  cursor: pointer;
+}
+
+.filter-group input:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+  background-color: #ffffff;
+}
+
+.filter-group input::placeholder {
+  color: #9ca3af;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 0.5rem;
+  align-items: end;
+}
+
+.search-btn, .reset-btn {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.search-btn {
+  background-color: #3498db;
+  color: white;
+}
+
+.search-btn:hover {
+  background-color: #2980b9;
+}
+
+.reset-btn {
+  background-color: #95a5a6;
+  color: white;
+}
+
+.reset-btn:hover {
+  background-color: #7f8c8d;
+}
+
+@media (max-width: 768px) {
+  .filter-controls {
+    grid-template-columns: 1fr;
+  }
+  
+  .filter-buttons {
+    justify-content: stretch;
+    margin-top: 0.5rem;
+  }
+  
+  .search-btn, .reset-btn {
+    flex: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .filter-panel {
+    padding: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .filter-group input {
+    padding: 0.6rem;
+  }
+  
+  .search-btn, .reset-btn {
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+  }
+}
